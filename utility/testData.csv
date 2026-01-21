@@ -1,0 +1,4 @@
+fromPort,toPort,name,address,city,state,zipCode,cardType,cardNumber,month,year,nameOnCard
+Boston,New York,Mariana,Arenales 807,Buenos Aires,Buenos Aires,1832,amex,45434658329453,05,2030,Mariana G
+Philadelphia,London,Juan,Corrientes 1234,Córdoba,Córdoba,5000,visa,1234567890123456,12,2028,Juan P
+Paris,Berlin,Ana,Rivadavia 456,Rosario,Santa Fe,2000,American Express,9876543210987654,08,2029,Ana M
