@@ -1,0 +1,1409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.2 on win32)" generated="2026-01-14T15:35:23.974026" rpa="false" schemaversion="5">
+<suite id="s1" name="apiGatito" source="C:\Users\MarianaGarcia1\OneDrive - EPAM\Documents\Tuty\automation\Api\apiGatito.robot">
+<kw name="Inicializar Suite Gatito" type="SETUP">
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-01-14T15:35:24.215256" level="INFO">Creating Session using : alias=cat_session, url=https://meowfacts.herokuapp.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<arg>cat_session</arg>
+<arg>https://meowfacts.herokuapp.com</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-01-14T15:35:24.214854" elapsed="0.000901"/>
+</kw>
+<status status="PASS" start="2026-01-14T15:35:24.213313" elapsed="0.002682"/>
+</kw>
+<test id="s1-t1" name="Test GET Cat Fact" line="11">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-01-14T15:35:24.218568" level="INFO">&amp;{params} = { lang=esp | count=20 }</msg>
+<var>&amp;{params}</var>
+<arg>lang=esp</arg>
+<arg>count=20</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-01-14T15:35:24.217449" elapsed="0.001211"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-01-14T15:35:25.165162" level="INFO">GET Request : url=https://meowfacts.herokuapp.com/?lang=esp&amp;count=20 
+ path_url=/?lang=esp&amp;count=20 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate, zstd', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-01-14T15:35:25.165391" level="INFO">GET Response : url=https://meowfacts.herokuapp.com/?lang=esp&amp;count=20 
+ status=200, reason=OK 
+ headers={'Access-Control-Allow-Headers': 'Accept, Authorization, Content-Type, Origin, X-Requested-With', 'Access-Control-Allow-Methods': 'GET', 'Access-Control-Allow-Origin': '*', 'Content-Length': '3323', 'Content-Security-Policy': "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests", 'Content-Type': 'application/json; charset=utf-8', 'Cross-Origin-Opener-Policy': 'same-origin', 'Cross-Origin-Resource-Policy': 'same-origin', 'Date': 'Wed, 14 Jan 2026 18:35:25 GMT', 'Etag': 'W/"cfb-cOoieVRd19Ax8I6gecYgSQgrsDU"', 'Nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'Origin-Agent-Cluster': '?1', 'Referrer-Policy': 'no-referrer', 'Report-To': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=ZvY4hGinSkKN45nRi4OfB5mMguGTP9VFJG3nv%2FO%2BQ14%3D\\u0026sid=1b10b0ff-8a76-4548-befa-353fc6c6c045\\u0026ts=1768415725"}],"max_age":3600}', 'Reporting-Endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=ZvY4hGinSkKN45nRi4OfB5mMguGTP9VFJG3nv%2FO%2BQ14%3D&amp;sid=1b10b0ff-8a76-4548-befa-353fc6c6c045&amp;ts=1768415725"', 'Server': 'Heroku', 'Strict-Transport-Security': 'max-age=15552000; includeSubDomains', 'Via': '1.1 heroku-router', 'X-Content-Type-Options': 'nosniff', 'X-Dns-Prefetch-Control': 'off', 'X-Download-Options': 'noopen', 'X-Frame-Options': 'SAMEORIGIN', 'X-Permitted-Cross-Domain-Policies': 'none', 'X-Xss-Protection': '0'} 
+ body={"data":["Los gatos son propensos a las enfermedades de las encías y a la caries dental. El veterinario o el dentista para gatos debe limpiarles los dientes una vez al año.","Las familias de gatos suelen jugar mejor en número par. Los gatos y los gatitos deben adquirirse en parejas siempre que sea posible.","En 1987, los gatos superaron a los perros como la mascota número uno en Estados Unidos.","Castrar a un gato alarga su vida dos o tres años.","El antepasado de todos los gatos domésticos es el gato salvaje africano, que aún existe hoy en día.","A Abraham Lincoln le encantaban los gatos. Tuvo cuatro mientras vivió en la Casa Blanca.","El color de los puntos en los gatos siameses está relacionado con el calor. Las zonas frías son más oscuras.","Los gatos tienen una media de 24 bigotes, dispuestos en cuatro filas horizontales a cada lado.","Muchas personas temen contraer una enfermedad protozoaria, la toxoplasmosis, de los gatos. Esta enfermedad puede causar enfermedades en el ser humano, pero lo que es más grave, puede provocar defectos congénitos en el feto. La toxoplasmosis es una enfermedad frecuente, que a veces se transmite a través de las heces de los gatos. La causa más frecuente es la ingestión de carne de vacuno cruda o poco hecha. Las mujeres embarazadas y las personas con el sistema inmunitario deprimido no deben tocar la caja de arena del gato. Aparte de eso, no hay ninguna razón para que estas personas tengan que evitar a los gatos.","Al igual que los pájaros, los gatos tienen una capacidad de volver a casa que utiliza su reloj biológico, el ángulo del sol y el campo magnético de la Tierra. Un gato alejado de su hogar puede volver a él. Pero si los dueños de un gato se alejan de su hogar, el gato no puede encontrarlos.","Julio César, Enrique II, Carlos XI y Napoleón tenían miedo de los gatos.","Además de oler con la nariz, los gatos pueden oler con un órgano adicional llamado órgano de Jacobson, situado en la superficie superior de la boca.","A los gatos se les puede enseñar a andar con correa, pero se necesita mucho tiempo y paciencia para enseñarles. Cuanto más joven sea el gato, más fácil le resultará aprender.","Se cree que los gatos atigrados deben su nombre a Attab, un distrito de Bagdad, actual capital de Irak.","En el antiguo Egipto, matar a un gato era un crimen castigado con la muerte.","Ronronear no siempre significa felicidad. El ronroneo puede significar que un gato está sufriendo un dolor terrible, como durante el parto. Los gatitos ronronean a su madre para hacerle saber que están tomando suficiente leche durante la lactancia. El ronroneo es un proceso de inhalación y exhalación que suele realizarse con la boca cerrada. Pero no se preocupe, si su gato ronronea mientras lo acaricia suavemente y lo estrecha contra usted, ¡es un gato feliz!","Las estadísticas indican que, en los últimos años, los amantes de los animales han mostrado preferencia por los gatos frente a los perros.","Algunas plantas de interior comunes venenosas para los gatos incluyen: Hiedra inglesa, iris, muérdago, filodendro y tejo.","Compruebe el pulso de su gato en la parte interior del muslo trasero, donde la pata se une al cuerpo. Normal para los gatos: 110-170 latidos por minuto.","Los gatos duermen el 70% de su vida."]} 
+ </msg>
+<msg time="2026-01-14T15:35:25.165550" level="INFO">C:\Users\MarianaGarcia1\AppData\Local\Programs\Python\Python314\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'meowfacts.herokuapp.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(</msg>
+<msg time="2026-01-14T15:35:25.166024" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<var>${response}</var>
+<arg>cat_session</arg>
+<arg>/</arg>
+<arg>params=${params}</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-01-14T15:35:24.219314" elapsed="0.946768"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.167283" level="INFO">Argument types are:
+&lt;class 'int'&gt;
+&lt;class 'str'&gt;</msg>
+<arg>${response.status_code}</arg>
+<arg>200</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.166538" elapsed="0.000831"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.168454" level="INFO">${json_response} = {'data': ['Los gatos son propensos a las enfermedades de las encías y a la caries dental. El veterinario o el dentista para gatos debe limpiarles los dientes una vez al año.', 'Las familias de gatos s...</msg>
+<var>${json_response}</var>
+<arg>${response.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.167717" elapsed="0.000801"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.168968" level="INFO">{'data': ['Los gatos son propensos a las enfermedades de las encías y a la caries dental. El veterinario o el dentista para gatos debe limpiarles los dientes una vez al año.', 'Las familias de gatos suelen jugar mejor en número par. Los gatos y los gatitos deben adquirirse en parejas siempre que sea posible.', 'En 1987, los gatos superaron a los perros como la mascota número uno en Estados Unidos.', 'Castrar a un gato alarga su vida dos o tres años.', 'El antepasado de todos los gatos domésticos es el gato salvaje africano, que aún existe hoy en día.', 'A Abraham Lincoln le encantaban los gatos. Tuvo cuatro mientras vivió en la Casa Blanca.', 'El color de los puntos en los gatos siameses está relacionado con el calor. Las zonas frías son más oscuras.', 'Los gatos tienen una media de 24 bigotes, dispuestos en cuatro filas horizontales a cada lado.', 'Muchas personas temen contraer una enfermedad protozoaria, la toxoplasmosis, de los gatos. Esta enfermedad puede causar enfermedades en el ser humano, pero lo que es más grave, puede provocar defectos congénitos en el feto. La toxoplasmosis es una enfermedad frecuente, que a veces se transmite a través de las heces de los gatos. La causa más frecuente es la ingestión de carne de vacuno cruda o poco hecha. Las mujeres embarazadas y las personas con el sistema inmunitario deprimido no deben tocar la caja de arena del gato. Aparte de eso, no hay ninguna razón para que estas personas tengan que evitar a los gatos.', 'Al igual que los pájaros, los gatos tienen una capacidad de volver a casa que utiliza su reloj biológico, el ángulo del sol y el campo magnético de la Tierra. Un gato alejado de su hogar puede volver a él. Pero si los dueños de un gato se alejan de su hogar, el gato no puede encontrarlos.', 'Julio César, Enrique II, Carlos XI y Napoleón tenían miedo de los gatos.', 'Además de oler con la nariz, los gatos pueden oler con un órgano adicional llamado órgano de Jacobson, situado en la superficie superior de la boca.', 'A los gatos se les puede enseñar a andar con correa, pero se necesita mucho tiempo y paciencia para enseñarles. Cuanto más joven sea el gato, más fácil le resultará aprender.', 'Se cree que los gatos atigrados deben su nombre a Attab, un distrito de Bagdad, actual capital de Irak.', 'En el antiguo Egipto, matar a un gato era un crimen castigado con la muerte.', 'Ronronear no siempre significa felicidad. El ronroneo puede significar que un gato está sufriendo un dolor terrible, como durante el parto. Los gatitos ronronean a su madre para hacerle saber que están tomando suficiente leche durante la lactancia. El ronroneo es un proceso de inhalación y exhalación que suele realizarse con la boca cerrada. Pero no se preocupe, si su gato ronronea mientras lo acaricia suavemente y lo estrecha contra usted, ¡es un gato feliz!', 'Las estadísticas indican que, en los últimos años, los amantes de los animales han mostrado preferencia por los gatos frente a los perros.', 'Algunas plantas de interior comunes venenosas para los gatos incluyen: Hiedra inglesa, iris, muérdago, filodendro y tejo.', 'Compruebe el pulso de su gato en la parte interior del muslo trasero, donde la pata se une al cuerpo. Normal para los gatos: 110-170 latidos por minuto.', 'Los gatos duermen el 70% de su vida.']}</msg>
+<arg>${json_response}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.168770" elapsed="0.000286"/>
+</kw>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.169621" level="INFO">Length is 1.</msg>
+<arg>${json_response}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.169413" elapsed="0.000269"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${json_response}</arg>
+<arg>data</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.169959" elapsed="0.000190"/>
+</kw>
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.170577" level="INFO">@{todos_los_hechos} = [ ]</msg>
+<var>@{todos_los_hechos}</var>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.170396" elapsed="0.000215"/>
+</kw>
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.171020" level="INFO">@{hechos_filtrados} = [ ]</msg>
+<var>@{hechos_filtrados}</var>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.170851" elapsed="0.000209"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.172768" level="INFO">Length is 162.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.172456" elapsed="0.000382"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.172980" elapsed="0.000233"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.173336" elapsed="0.000552"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.175028" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.174198" elapsed="0.000913"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.175431" elapsed="0.000276"/>
+</kw>
+<var name="${fact}">Los gatos son propensos a las enfermedades de las encías y a la caries dental. El veterinario o el dentista para gatos debe limpiarles los dientes una vez al año.</var>
+<status status="PASS" start="2026-01-14T15:35:25.172222" elapsed="0.003607"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.176363" level="INFO">Length is 132.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.176197" elapsed="0.000235"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.176550" elapsed="0.000200"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.176878" elapsed="0.000467"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.177916" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.177543" elapsed="0.000411"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.178104" elapsed="0.000148"/>
+</kw>
+<var name="${fact}">Las familias de gatos suelen jugar mejor en número par. Los gatos y los gatitos deben adquirirse en parejas siempre que sea posible.</var>
+<status status="PASS" start="2026-01-14T15:35:25.176083" elapsed="0.002272"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.178758" level="INFO">Length is 87.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.178604" elapsed="0.000212"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.178924" elapsed="0.000195"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.179228" elapsed="0.000396"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.180071" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.179773" elapsed="0.000335"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.180241" elapsed="0.000130"/>
+</kw>
+<var name="${fact}">En 1987, los gatos superaron a los perros como la mascota número uno en Estados Unidos.</var>
+<status status="PASS" start="2026-01-14T15:35:25.178512" elapsed="0.001923"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.180798" level="INFO">Length is 49.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.180667" elapsed="0.000182"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.180950" elapsed="0.000165"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.181219" elapsed="0.000331"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.181978" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.181701" elapsed="0.000310"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.182131" elapsed="0.000143"/>
+</kw>
+<var name="${fact}">Castrar a un gato alarga su vida dos o tres años.</var>
+<status status="PASS" start="2026-01-14T15:35:25.180582" elapsed="0.001762"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.182710" level="INFO">Length is 99.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.182569" elapsed="0.000205"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.182886" elapsed="0.000165"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.183157" elapsed="0.000316"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.183876" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.183606" elapsed="0.000303"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.184036" elapsed="0.000133"/>
+</kw>
+<var name="${fact}">El antepasado de todos los gatos domésticos es el gato salvaje africano, que aún existe hoy en día.</var>
+<status status="PASS" start="2026-01-14T15:35:25.182477" elapsed="0.001758"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.184575" level="INFO">Length is 88.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.184446" elapsed="0.000201"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.184751" elapsed="0.000171"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.185032" elapsed="0.000379"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.186072" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.185648" elapsed="0.000480"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.186329" elapsed="0.000206"/>
+</kw>
+<var name="${fact}">A Abraham Lincoln le encantaban los gatos. Tuvo cuatro mientras vivió en la Casa Blanca.</var>
+<status status="PASS" start="2026-01-14T15:35:25.184365" elapsed="0.002267"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.187274" level="INFO">Length is 108.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.187022" elapsed="0.000333"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.187543" elapsed="0.000287"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.188013" elapsed="0.000500"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.189048" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.188714" elapsed="0.000379"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.189234" elapsed="0.000138"/>
+</kw>
+<var name="${fact}">El color de los puntos en los gatos siameses está relacionado con el calor. Las zonas frías son más oscuras.</var>
+<status status="PASS" start="2026-01-14T15:35:25.186860" elapsed="0.002580"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.189805" level="INFO">Length is 94.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.189666" elapsed="0.000193"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.189974" elapsed="0.000175"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.190281" elapsed="0.000307"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.190983" level="INFO">${contains_tienen} = True</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.190716" elapsed="0.000300"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Run Keywords" owner="BuiltIn">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.191719" elapsed="0.000774"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.192867" elapsed="0.000339"/>
+</kw>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.191384" elapsed="0.001929"/>
+</kw>
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.191147" elapsed="0.002283"/>
+</kw>
+<var name="${fact}">Los gatos tienen una media de 24 bigotes, dispuestos en cuatro filas horizontales a cada lado.</var>
+<status status="PASS" start="2026-01-14T15:35:25.189582" elapsed="0.003943"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.194128" level="INFO">Length is 617.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.193884" elapsed="0.000327"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.194383" elapsed="0.000270"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.194782" elapsed="0.000466"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.196056" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.195519" elapsed="0.000601"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.196360" elapsed="0.000248"/>
+</kw>
+<var name="${fact}">Muchas personas temen contraer una enfermedad protozoaria, la toxoplasmosis, de los gatos. Esta enfermedad puede causar enfermedades en el ser humano, pero lo que es más grave, puede provocar defectos...</var>
+<status status="PASS" start="2026-01-14T15:35:25.193738" elapsed="0.002992"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.197359" level="INFO">Length is 289.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.197128" elapsed="0.000323"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.197643" elapsed="0.000305"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.198156" elapsed="0.000596"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.199322" level="INFO">${contains_tienen} = True</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.198983" elapsed="0.000377"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Run Keywords" owner="BuiltIn">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.199850" elapsed="0.000503"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.200645" elapsed="0.000367"/>
+</kw>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.199709" elapsed="0.001427"/>
+</kw>
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.199507" elapsed="0.001753"/>
+</kw>
+<var name="${fact}">Al igual que los pájaros, los gatos tienen una capacidad de volver a casa que utiliza su reloj biológico, el ángulo del sol y el campo magnético de la Tierra. Un gato alejado de su hogar puede volver ...</var>
+<status status="PASS" start="2026-01-14T15:35:25.196982" elapsed="0.004371"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.201981" level="INFO">Length is 72.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.201765" elapsed="0.000278"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.202196" elapsed="0.000253"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.202575" elapsed="0.000393"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.203692" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.203174" elapsed="0.000576"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.203974" elapsed="0.000213"/>
+</kw>
+<var name="${fact}">Julio César, Enrique II, Carlos XI y Napoleón tenían miedo de los gatos.</var>
+<status status="PASS" start="2026-01-14T15:35:25.201639" elapsed="0.002662"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.204815" level="INFO">Length is 148.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.204628" elapsed="0.000287"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.205100" elapsed="0.000276"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.205520" elapsed="0.000461"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.206705" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.206221" elapsed="0.000540"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.206983" elapsed="0.000227"/>
+</kw>
+<var name="${fact}">Además de oler con la nariz, los gatos pueden oler con un órgano adicional llamado órgano de Jacobson, situado en la superficie superior de la boca.</var>
+<status status="PASS" start="2026-01-14T15:35:25.204510" elapsed="0.002824"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.207971" level="INFO">Length is 174.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.207732" elapsed="0.000325"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.208252" elapsed="0.000272"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.208733" elapsed="0.000686"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.210105" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.209656" elapsed="0.000505"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.210361" elapsed="0.000197"/>
+</kw>
+<var name="${fact}">A los gatos se les puede enseñar a andar con correa, pero se necesita mucho tiempo y paciencia para enseñarles. Cuanto más joven sea el gato, más fácil le resultará aprender.</var>
+<status status="PASS" start="2026-01-14T15:35:25.207569" elapsed="0.003096"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.211099" level="INFO">Length is 103.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.210919" elapsed="0.000247"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.211277" elapsed="0.000183"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.211578" elapsed="0.000385"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.212482" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.212167" elapsed="0.000352"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.212668" elapsed="0.000135"/>
+</kw>
+<var name="${fact}">Se cree que los gatos atigrados deben su nombre a Attab, un distrito de Bagdad, actual capital de Irak.</var>
+<status status="PASS" start="2026-01-14T15:35:25.210822" elapsed="0.002046"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.213276" level="INFO">Length is 76.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.213094" elapsed="0.000242"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.213445" elapsed="0.000190"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.213754" elapsed="0.000385"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.214816" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.214363" elapsed="0.000564"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.215167" elapsed="0.000232"/>
+</kw>
+<var name="${fact}">En el antiguo Egipto, matar a un gato era un crimen castigado con la muerte.</var>
+<status status="PASS" start="2026-01-14T15:35:25.213008" elapsed="0.002514"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.216183" level="INFO">Length is 463.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.215952" elapsed="0.000316"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.216453" elapsed="0.000307"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.216956" elapsed="0.000517"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.218144" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.217697" elapsed="0.000489"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.218374" elapsed="0.000186"/>
+</kw>
+<var name="${fact}">Ronronear no siempre significa felicidad. El ronroneo puede significar que un gato está sufriendo un dolor terrible, como durante el parto. Los gatitos ronronean a su madre para hacerle saber que está...</var>
+<status status="PASS" start="2026-01-14T15:35:25.215765" elapsed="0.002890"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.219488" level="INFO">Length is 138.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.219128" elapsed="0.000497"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.219902" elapsed="0.000420"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.220544" elapsed="0.000496"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.221639" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.221252" elapsed="0.000436"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.221855" elapsed="0.000151"/>
+</kw>
+<var name="${fact}">Las estadísticas indican que, en los últimos años, los amantes de los animales han mostrado preferencia por los gatos frente a los perros.</var>
+<status status="PASS" start="2026-01-14T15:35:25.218941" elapsed="0.003137"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.222482" level="INFO">Length is 121.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.222328" elapsed="0.000209"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.222648" elapsed="0.000195"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.222962" elapsed="0.000456"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.224104" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.223657" elapsed="0.000500"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.224362" elapsed="0.000200"/>
+</kw>
+<var name="${fact}">Algunas plantas de interior comunes venenosas para los gatos incluyen: Hiedra inglesa, iris, muérdago, filodendro y tejo.</var>
+<status status="PASS" start="2026-01-14T15:35:25.222234" elapsed="0.002440"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.225360" level="INFO">Length is 152.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.225085" elapsed="0.000370"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.225661" elapsed="0.000307"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.226169" elapsed="0.000435"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.227196" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.226800" elapsed="0.000444"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.227434" elapsed="0.000178"/>
+</kw>
+<var name="${fact}">Compruebe el pulso de su gato en la parte interior del muslo trasero, donde la pata se une al cuerpo. Normal para los gatos: 110-170 latidos por minuto.</var>
+<status status="PASS" start="2026-01-14T15:35:25.224894" elapsed="0.002821"/>
+</iter>
+<iter>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.228315" level="INFO">Length is 36.</msg>
+<arg>${fact}</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.228103" elapsed="0.000293"/>
+</kw>
+<kw name="Append To List" owner="Collections">
+<arg>${todos_los_hechos}</arg>
+<arg>${fact}</arg>
+<doc>Adds ``values`` to the end of ``list``.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.228550" elapsed="0.000248"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Hecho de gatito: ${fact}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.228963" elapsed="0.000436"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.229901" level="INFO">${contains_tienen} = False</msg>
+<var>${contains_tienen}</var>
+<arg>"tienen" in "${fact}".lower()</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.229577" elapsed="0.000359"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${contains_tienen}</arg>
+<arg>Run Keywords</arg>
+<arg>Log To Console</arg>
+<arg>*** FILTRADO *** Hecho de gatito con "tienen": ${fact}</arg>
+<arg>AND</arg>
+<arg>Append To List</arg>
+<arg>${hechos_filtrados}</arg>
+<arg>${fact}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.230073" elapsed="0.000133"/>
+</kw>
+<var name="${fact}">Los gatos duermen el 70% de su vida.</var>
+<status status="PASS" start="2026-01-14T15:35:25.227967" elapsed="0.002306"/>
+</iter>
+<var>${fact}</var>
+<value>@{json_response}[data]</value>
+<status status="PASS" start="2026-01-14T15:35:25.171662" elapsed="0.058654"/>
+</for>
+<kw name="Generar Reporte Bonito">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.232215" level="INFO">${html} = &lt;!DOCTYPE html&gt;</msg>
+<var>${html}</var>
+<arg>&lt;!DOCTYPE html&gt;</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.232036" elapsed="0.000217"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.232583" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt;</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;html lang="es"&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.232379" elapsed="0.000238"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.232930" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt;</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;head&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.232734" elapsed="0.000232"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.233505" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt;</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;meta charset="UTF-8"&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.233119" elapsed="0.000453"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.234076" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt;</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.233796" elapsed="0.000334"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.234506" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt;</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;style&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.234284" elapsed="0.000257"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.234900" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-align: center; }</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.234686" elapsed="0.000252"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.235306" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>h1 { color: #ff69b4; }</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.235098" elapsed="0.000243"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.235612" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>.gato { font-size: 50px; color: #ffa500; }</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.235448" elapsed="0.000201"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.235911" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>.hecho { background-color: #e6f7ff; margin: 10px; padding: 10px; border-radius: 5px; }</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.235750" elapsed="0.000198"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.236216" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>.filtrado { background-color: #ffe6e6; border: 2px solid #ff0000; }</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.236051" elapsed="0.000200"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.236517" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;/style&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.236356" elapsed="0.000194"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.236890" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;/head&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.236699" elapsed="0.000226"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.237195" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;body&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.237030" elapsed="0.000197"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.237878" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;h1&gt;Reporte de Hechos de Gatitos 🐱&lt;/h1&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.237329" elapsed="0.000619"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.238339" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="gato"&gt;🐱&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.238105" elapsed="0.000268"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.238641" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;h2&gt;Todos los Hechos Encontrados&lt;/h2&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.238484" elapsed="0.000188"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.239305" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.239050" elapsed="0.000293"/>
+</kw>
+<var name="${hecho}">Los gatos son propensos a las enfermedades de las encías y a la caries dental. El veterinario o el dentista para gatos debe limpiarles los dientes una vez al año.</var>
+<status status="PASS" start="2026-01-14T15:35:25.238962" elapsed="0.000434"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.239857" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.239608" elapsed="0.000284"/>
+</kw>
+<var name="${hecho}">Las familias de gatos suelen jugar mejor en número par. Los gatos y los gatitos deben adquirirse en parejas siempre que sea posible.</var>
+<status status="PASS" start="2026-01-14T15:35:25.239503" elapsed="0.000437"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.240322" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.240109" elapsed="0.000248"/>
+</kw>
+<var name="${hecho}">En 1987, los gatos superaron a los perros como la mascota número uno en Estados Unidos.</var>
+<status status="PASS" start="2026-01-14T15:35:25.240033" elapsed="0.000370"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.240787" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.240569" elapsed="0.000250"/>
+</kw>
+<var name="${hecho}">Castrar a un gato alarga su vida dos o tres años.</var>
+<status status="PASS" start="2026-01-14T15:35:25.240491" elapsed="0.000375"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.241245" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.241032" elapsed="0.000247"/>
+</kw>
+<var name="${hecho}">El antepasado de todos los gatos domésticos es el gato salvaje africano, que aún existe hoy en día.</var>
+<status status="PASS" start="2026-01-14T15:35:25.240953" elapsed="0.000372"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.241745" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.241494" elapsed="0.000289"/>
+</kw>
+<var name="${hecho}">A Abraham Lincoln le encantaban los gatos. Tuvo cuatro mientras vivió en la Casa Blanca.</var>
+<status status="PASS" start="2026-01-14T15:35:25.241412" elapsed="0.000418"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.242332" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.242077" elapsed="0.000294"/>
+</kw>
+<var name="${hecho}">El color de los puntos en los gatos siameses está relacionado con el calor. Las zonas frías son más oscuras.</var>
+<status status="PASS" start="2026-01-14T15:35:25.241990" elapsed="0.000432"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.242844" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.242616" elapsed="0.000262"/>
+</kw>
+<var name="${hecho}">Los gatos tienen una media de 24 bigotes, dispuestos en cuatro filas horizontales a cada lado.</var>
+<status status="PASS" start="2026-01-14T15:35:25.242519" elapsed="0.000407"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.243324" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.243099" elapsed="0.000257"/>
+</kw>
+<var name="${hecho}">Muchas personas temen contraer una enfermedad protozoaria, la toxoplasmosis, de los gatos. Esta enfermedad puede causar enfermedades en el ser humano, pero lo que es más grave, puede provocar defectos...</var>
+<status status="PASS" start="2026-01-14T15:35:25.243021" elapsed="0.000381"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.243804" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.243564" elapsed="0.000273"/>
+</kw>
+<var name="${hecho}">Al igual que los pájaros, los gatos tienen una capacidad de volver a casa que utiliza su reloj biológico, el ángulo del sol y el campo magnético de la Tierra. Un gato alejado de su hogar puede volver ...</var>
+<status status="PASS" start="2026-01-14T15:35:25.243491" elapsed="0.000397"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.244281" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.244055" elapsed="0.000260"/>
+</kw>
+<var name="${hecho}">Julio César, Enrique II, Carlos XI y Napoleón tenían miedo de los gatos.</var>
+<status status="PASS" start="2026-01-14T15:35:25.243978" elapsed="0.000381"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.244744" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.244521" elapsed="0.000257"/>
+</kw>
+<var name="${hecho}">Además de oler con la nariz, los gatos pueden oler con un órgano adicional llamado órgano de Jacobson, situado en la superficie superior de la boca.</var>
+<status status="PASS" start="2026-01-14T15:35:25.244444" elapsed="0.000379"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.245253" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.245008" elapsed="0.000285"/>
+</kw>
+<var name="${hecho}">A los gatos se les puede enseñar a andar con correa, pero se necesita mucho tiempo y paciencia para enseñarles. Cuanto más joven sea el gato, más fácil le resultará aprender.</var>
+<status status="PASS" start="2026-01-14T15:35:25.244909" elapsed="0.000436"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.245906" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.245524" elapsed="0.000437"/>
+</kw>
+<var name="${hecho}">Se cree que los gatos atigrados deben su nombre a Attab, un distrito de Bagdad, actual capital de Irak.</var>
+<status status="PASS" start="2026-01-14T15:35:25.245444" elapsed="0.000597"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.246637" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.246325" elapsed="0.000350"/>
+</kw>
+<var name="${hecho}">En el antiguo Egipto, matar a un gato era un crimen castigado con la muerte.</var>
+<status status="PASS" start="2026-01-14T15:35:25.246190" elapsed="0.000537"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.247165" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.246933" elapsed="0.000299"/>
+</kw>
+<var name="${hecho}">Ronronear no siempre significa felicidad. El ronroneo puede significar que un gato está sufriendo un dolor terrible, como durante el parto. Los gatitos ronronean a su madre para hacerle saber que está...</var>
+<status status="PASS" start="2026-01-14T15:35:25.246827" elapsed="0.000475"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.254401" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.247493" elapsed="0.006970"/>
+</kw>
+<var name="${hecho}">Las estadísticas indican que, en los últimos años, los amantes de los animales han mostrado preferencia por los gatos frente a los perros.</var>
+<status status="PASS" start="2026-01-14T15:35:25.247406" elapsed="0.007136"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.255111" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.254816" elapsed="0.000336"/>
+</kw>
+<var name="${hecho}">Algunas plantas de interior comunes venenosas para los gatos incluyen: Hiedra inglesa, iris, muérdago, filodendro y tejo.</var>
+<status status="PASS" start="2026-01-14T15:35:25.254685" elapsed="0.000524"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.255709" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.255420" elapsed="0.000330"/>
+</kw>
+<var name="${hecho}">Compruebe el pulso de su gato en la parte interior del muslo trasero, donde la pata se une al cuerpo. Normal para los gatos: 110-170 latidos por minuto.</var>
+<status status="PASS" start="2026-01-14T15:35:25.255321" elapsed="0.000483"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.256254" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.256000" elapsed="0.000290"/>
+</kw>
+<var name="${hecho}">Los gatos duermen el 70% de su vida.</var>
+<status status="PASS" start="2026-01-14T15:35:25.255910" elapsed="0.000431"/>
+</iter>
+<var>${hecho}</var>
+<value>@{todos}</value>
+<status status="PASS" start="2026-01-14T15:35:25.238761" elapsed="0.017618"/>
+</for>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.256696" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;h2&gt;Hechos Filtrados (con "tienen")&lt;/h2&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.256503" elapsed="0.000228"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.257297" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho filtrado"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.257049" elapsed="0.000284"/>
+</kw>
+<var name="${hecho}">Los gatos tienen una media de 24 bigotes, dispuestos en cuatro filas horizontales a cada lado.</var>
+<status status="PASS" start="2026-01-14T15:35:25.256966" elapsed="0.000417"/>
+</iter>
+<iter>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.257817" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;div class="hecho filtrado"&gt;${hecho}&lt;/div&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.257557" elapsed="0.000295"/>
+</kw>
+<var name="${hecho}">Al igual que los pájaros, los gatos tienen una capacidad de volver a casa que utiliza su reloj biológico, el ángulo del sol y el campo magnético de la Tierra. Un gato alejado de su hogar puede volver ...</var>
+<status status="PASS" start="2026-01-14T15:35:25.257478" elapsed="0.000424"/>
+</iter>
+<var>${hecho}</var>
+<value>@{filtrados}</value>
+<status status="PASS" start="2026-01-14T15:35:25.256811" elapsed="0.001131"/>
+</for>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.258250" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;/body&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.258058" elapsed="0.000297"/>
+</kw>
+<kw name="Catenate" owner="BuiltIn">
+<msg time="2026-01-14T15:35:25.259031" level="INFO">${html} = &lt;!DOCTYPE html&gt; &lt;html lang="es"&gt; &lt;head&gt; &lt;meta charset="UTF-8"&gt; &lt;title&gt;Reporte de Hechos de Gatitos&lt;/title&gt; &lt;style&gt; body { font-family: Arial, sans-serif; background-color: #f0f8ff; color: #333; text-a...</msg>
+<var>${html}</var>
+<arg>${html}</arg>
+<arg>&lt;/html&gt;</arg>
+<doc>Catenates the given items together and returns the resulted string.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.258547" elapsed="0.000557"/>
+</kw>
+<kw name="Create File" owner="OperatingSystem">
+<msg time="2026-01-14T15:35:25.261656" level="INFO" html="true">Created file '&lt;a href="file://C:\Users\MarianaGarcia1\OneDrive - EPAM\Documents\Tuty\automation\Api\Result\reporte_gatitos.html"&gt;C:\Users\MarianaGarcia1\OneDrive - EPAM\Documents\Tuty\automation\Api\Result\reporte_gatitos.html&lt;/a&gt;'.</msg>
+<arg>Api/Result/reporte_gatitos.html</arg>
+<arg>${html}</arg>
+<doc>Creates a file with the given content and encoding.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.259284" elapsed="0.002644"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Reporte generado: Api/Result/reporte_gatitos.html</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-01-14T15:35:25.262201" elapsed="0.000708"/>
+</kw>
+<arg>${todos_los_hechos}</arg>
+<arg>${hechos_filtrados}</arg>
+<status status="PASS" start="2026-01-14T15:35:25.231530" elapsed="0.031601"/>
+</kw>
+<doc>Prueba de consulta GET a la API de hechos de gatitos</doc>
+<tag>api</tag>
+<tag>cat</tag>
+<status status="PASS" start="2026-01-14T15:35:24.216169" elapsed="1.047634"/>
+</test>
+<doc>Suite de tests para API de hechos de gatitos</doc>
+<status status="PASS" start="2026-01-14T15:35:23.978737" elapsed="1.286549"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">api</stat>
+<stat pass="1" fail="0" skip="0">cat</stat>
+</tag>
+<suite>
+<stat name="apiGatito" id="s1" pass="1" fail="0" skip="0">apiGatito</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
